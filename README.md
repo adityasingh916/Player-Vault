@@ -2,7 +2,7 @@
 
 ## 🔰 Project Overview
 
- Player Vault is a front-end web application that simulates a modern e-commerce storefront tailored for gaming culture and streetwear enthusiasts. Focused on modern aesthetics and techwear essentials, the platform allows users to browse, search, and filter a curated catalog of apparel. This project is built to demonstrate core web development concepts, including public API integration, responsive UI design, and advanced DOM manipulation using JavaScript.
+h Player Vault is a front-end web application that simulates a modern e-commerce storefront tailored for gaming culture and streetwear enthusiasts. Focused on modern aesthetics and techwear essentials, the platform allows users to browse, search, and filter a curated catalog of apparel. This project is built to demonstrate core web development concepts, including public API integration, responsive UI design, and advanced DOM manipulation using JavaScript.
 
 ## 🔌 API Reference
 **Fake Store API:** [https://fakestoreapi.com/products](https://fakestoreapi.com/products)
