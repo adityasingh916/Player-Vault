@@ -19,10 +19,10 @@ function getClothes(idNumber, word) {
             'x-rapidapi-host': host
         }
     })
-    .then(function(answer) {
+        .then(function (answer) {
         return answer.json();
     })
-    .then(function(jsonAnswer) {
+        .then(function (jsonAnswer) {
         if (jsonAnswer.products !== undefined) {
             clothesList = jsonAnswer.products; 
             textOnScreen.innerHTML = "Showing 30 items for " + word;
@@ -33,7 +33,7 @@ function getClothes(idNumber, word) {
             showClothes([]);
         }
     })
-    .catch(function(error) {
+        .catch(function (error) {
         textOnScreen.innerHTML = "Error loading clothes from ASOS!";
     });
 }

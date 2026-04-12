@@ -1,6 +1,6 @@
 let myInput = document.getElementById('searchBar');
 
-myInput.addEventListener('input', function() {
+myInput.addEventListener('input', function () {
     let typedLetters = myInput.value.toLowerCase();
     
     if (typedLetters === '') {
@@ -8,10 +8,10 @@ myInput.addEventListener('input', function() {
     } else {
         let searchResults = [];
         
-        for(let i=0; i < clothesList.length; i++) {
+        for (let i = 0; i < clothesList.length; i++) {
             let nameLower = clothesList[i].name.toLowerCase();
             
-            if(nameLower.indexOf(typedLetters) !== -1) {
+            if (nameLower.indexOf(typedLetters) !== -1) {
                 searchResults.push(clothesList[i]);
             }
         }
