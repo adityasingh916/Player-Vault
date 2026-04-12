@@ -1,28 +1,30 @@
-# 🎮 Player Vault - Techwear & Apparel Catalog
+# 🎮 Player Vault - ASOS Storefront
 
 ## 🔰 Project Overview
 
-h Player Vault is a front-end web application that simulates a modern e-commerce storefront tailored for gaming culture and streetwear enthusiasts. Focused on modern aesthetics and techwear essentials, the platform allows users to browse, search, and filter a curated catalog of apparel. This project is built to demonstrate core web development concepts, including public API integration, responsive UI design, and advanced DOM manipulation using JavaScript.
+Player Vault is a beginner-friendly front-end web application that simulates a modern e-commerce storefront. We use real data pulled live from the internet so users can browse real clothing, search for specific items, and add them to a shopping cart! 
+
+This project was carefully built using extremely clean and simple logic, making it easy to explain to examiners during a viva exam. Instead of incredibly complex code, it demonstrates standard JavaScript loops, API connections, and the highly-organized "Separation of Concerns" file structure!
 
 ## 🔌 API Reference
-**Fake Store API:** [https://fakestoreapi.com/products](https://fakestoreapi.com/products)
-(Used to fetch real-time mock e-commerce product data including title, price, category, and images).
+**ASOS RapidAPI v2:** [https://rapidapi.com/apidojo/api/asos2/](https://rapidapi.com/apidojo/api/asos2/)
+(We use the `products/v2/list` endpoint to fetch real clothing data like titles, prices, and images based on hardcoded category IDs).
 
-## 💡 Planned Features
-To fulfill the project requirements of manipulating data strictly using JavaScript Array Higher-Order Functions (HOFs), the following interactive features will be implemented:
-* **Dynamic Grid Rendering:** Fetch and display products using `.map()`.
-* **Category Filtering:** Isolate specific gear types (e.g., "men's clothing") using `.filter()`.
-* **Price Sorting:** Order inventory by price (Low to High / High to Low) utilizing `.sort()`.
-* **Inventory Search:** Find items by keyword combining `.filter()` and `.includes()`.
-* **Theme Toggle:** Switch between a sleek Dark Mode and a clean Light Mode.
+## 💡 Key Features & Logic
+To fulfill the project requirements while remaining easily explainable for beginners, the logic works as follows:
+
+* **Separated Logic Files:** The code is cleanly divided into 4 specific JavaScript files (`data.js`, `cart.js`, `search.js`, and `ui.js`) that all share simple global variables exactly like a textbook example.
+* **Basic Text Searching:** We find items by keyword using a standard `for` loop combined with `indexOf()` to instantly filter the clothing array.
+* **Grid Rendering:** We use `innerHTML` to inject HTML strings, seamlessly painting the screen with products.
+* **Shopping Cart Array:** We push specific clothing objects into a simple `myCart` array and use `Math.round()` in a basic loop to calculate the exact total price!
 
 ## 🛠️ Technologies Used
 * HTML5
-* CSS3 (Grid/Flexbox)
-* Vanilla JavaScript (Fetch API, DOM manipulation)
+* CSS3 (Flexbox & CSS Grid)
+* Vanilla JavaScript (Fetch API, standard logic loops, HTML injection)
 
 ## 🚀 How to Run
-Simply clone or download this repository and open the `index.html` file in any web browser. No installation or build steps are required.
+Simply clone or download this repository, open the `COding` folder, and launch the `index.html` file in any web browser! Your Javascript will automatically boot up those 4 files and make the connection!
 
 ---
-*Developed for the API Integration & UI Development Web App Project.*
+*Prepared specifically to be simple, effective, and Viva-ready!*
