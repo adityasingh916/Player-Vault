@@ -1,0 +1,219 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #000000;
+    margin: 0;
+    padding: 0; 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0f172a;
+    padding: 20px 40px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin: 0;
+}
+
+.cartBox {
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #ffffff; 
+    color: #0f172a;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+}
+
+#cartNumber {
+    color: #ff3e3e;
+}
+
+.buttonGroup {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #dddddd;
+    margin-bottom: 20px;
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+}
+
+.catBtn {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #0f172a;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.catBtn:hover {
+    background-color: #38bdf8;
+    color: #000000;
+}
+
+.searchArea {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.searchArea input {
+    width: 40%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+}
+
+.sortBox {
+    padding: 12px;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.gridBox {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.clothesCard {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    width: 300px; 
+    margin-bottom: 30px;
+    overflow: hidden; 
+}
+
+.clothesCard:hover {
+    border: 3px solid #0f172a;
+}
+
+.clothesCard img {
+    width: 100%;
+    height: 350px;
+}
+
+.clothesInfo {
+    padding: 15px;
+    text-align: center;
+}
+
+.clothesTitle {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    height: 40px; 
+    overflow: hidden;
+    color: #000000;
+}
+
+.clothesPrice {
+    font-weight: bold;
+    color: #ff3e3e;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.cartButton {
+    width: 100%;
+    padding: 12px;
+    background-color: #0f172a;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.cartButton:hover {
+    background-color: #38bdf8;
+    color: #000000; 
+}
+
+/* --- NIGHT MODE OVERRIDES --- 
+   These rules only become active when Javascript adds the "dark" class to the <body> tag! 
+*/
+body.dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+body.dark .cartBox,
+body.dark .buttonGroup,
+body.dark .searchArea input,
+body.dark .sortBox,
+body.dark .clothesCard {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border-color: #444444;
+}
+
+body.dark .clothesTitle,
+body.dark #screenText {
+    color: #ffffff;
+}
+
+/* --- PHONE LAYOUT --- 
+   This explicitly changes styles when the screen size is smaller than 768 pixels!
+*/
+@media (max-width: 768px) {
+    
+    /* Make the top bar stack vertically instead of side-by-side */
+    header {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+    
+    /* Push the cart button down so it isn't touching the title */
+    .cartBox {
+        margin-top: 15px;
+    }
+    
+    /* Make the search bar and sort box take up the full screen width */
+    .searchArea input {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+    
+    .sortBox {
+        width: 90%;
+        margin-left: 0;
+    }
+    
+    /* Allow the clothing cards to shrink to fit small phone screens */
+    .clothesCard {
+        width: 90%; 
+        max-width: 350px;
+    }
+    
+    /* Fix paddings so it doesn't bleed off the side of the tiny screen */
+    .buttonGroup {
+        padding: 10px;
+    }
+}

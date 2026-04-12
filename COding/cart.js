@@ -1,4 +1,4 @@
-window.addClick = function(idOfClothes) {
+function addClick(idOfClothes) {
     let pickedClothes = null;
     
     for(let i=0; i < clothesList.length; i++) {
@@ -26,7 +26,7 @@ window.addClick = function(idOfClothes) {
             calculateMoney();
         }
     }
-};
+}
 
 function calculateMoney() {
     let moneySum = 0;
@@ -35,5 +35,5 @@ function calculateMoney() {
         moneySum = moneySum + myCart[i].rawMoney;
     }
     
-    document.getElementById('moneyTotal').innerHTML = ` | Total: $${Math.round(moneySum)}`;
+    document.getElementById('moneyTotal').innerHTML = " | Total: $" + Math.round(moneySum);
 }
